@@ -1,16 +1,74 @@
-# React + Vite
+# DevFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the DevFlow frontend repository! DevFlow is a premium, professional web application designed with a sleek, minimalist grayscale aesthetic. It features dynamic and smooth animations, providing a high-end production-grade user experience.
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Premium UI/UX:** Minimalist grayscale design with a focus on typography and layout.
+- **Smooth Animations:** Powered by Framer Motion for seamless page transitions and micro-interactions.
+- **Responsive Layout:** fully functional and visually appealing across all device sizes.
+- **Custom Cursor:** Features an "Aura" energy-inspired custom cursor for a unique interactive experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Framework:** [React 18](https://react.dev/)
+- **Build Tool:** [Vite](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Routing:** [React Router DOM](https://reactrouter.com/)
+- **Icons:** [Lucide React](https://lucide.dev/)
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Follow these steps to set up the project locally on your machine.
 
-## Expanding the ESLint configuration
+### Prerequisites
+Make sure you have the following installed:
+- [Node.js](https://nodejs.org/) (Version 18 or higher recommended)
+- npm (comes with Node.js) or yarn
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. **Navigate to the frontend directory:**
+   ```bash
+   cd "DevFlow/Frontend"
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+### Running the Development Server
+
+To start the local development server, run:
+```bash
+npm run dev
+```
+
+Open your browser and navigate to `http://localhost:5173` to view the application. The page will reload automatically if you make edits.
+
+## 📁 Project Structure
+
+```text
+src/
+├── components/   # Reusable UI components (layout, ui, etc.)
+├── pages/        # Main application pages (Landing, ProjectDetails, etc.)
+├── index.css     # Global styles and Tailwind configuration
+├── main.jsx      # Application entry point
+└── App.jsx       # Root component and routing setup
+```
+
+## 🤝 Contributing
+
+We welcome contributions to DevFlow! Here's how you can help:
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix: `git checkout -b feature-name`
+3. Commit your changes: `git commit -m 'Add some feature'`
+4. Push to the branch: `git push origin feature-name`
+5. Submit a pull request.
+
+Please ensure your code follows the existing style, which relies heavily on Tailwind CSS utility classes and functional React components.
